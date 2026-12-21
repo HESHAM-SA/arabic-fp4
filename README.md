@@ -6,7 +6,9 @@ weights live on Hugging Face. It is for anyone who wants to run these models on 
 
 ## Demo
 
-There is no hosted demo. Each model page on Hugging Face lists its files.
+There is no hosted demo. All checkpoints are grouped in the
+[ArabicFP4 collection](https://huggingface.co/collections/HeshamSA/arabicfp4-6b29bb66f71e17886f65e4ba),
+and each model page on Hugging Face lists its files.
 
 ## How it works
 
@@ -16,8 +18,8 @@ each model page include `hf_quant_config.json`, which records the producer as NV
 TensorRT Model Optimizer (`modelopt` 0.45.0), the quantization algorithm, and that `lm_head`
 and the token embeddings were left unquantized.
 
-The suffixes (`msa`, `gulf`, `mixed`) are shown exactly as they appear in the ids. A trailing
-underscore is part of some ids and is kept.
+The suffixes (`msa`, `gulf`, `mixed`) are shown exactly as they appear in the ids. Two ids still
+end in an underscore, because the id without it is taken by another repository.
 
 ## Models (31 distinct checkpoints in 48 repositories)
 
@@ -32,9 +34,9 @@ files; the ids are listed as published.
 | [allam-7b-instruct-preview-mxfp4-gulf](https://huggingface.co/HeshamSA/allam-7b-instruct-preview-mxfp4-gulf) | MXFP4 | `gulf` |
 | [allam-7b-instruct-preview-mxfp4-mixed](https://huggingface.co/HeshamSA/allam-7b-instruct-preview-mxfp4-mixed) | MXFP4 | `mixed` |
 | [allam-7b-instruct-preview-mxfp4-msa](https://huggingface.co/HeshamSA/allam-7b-instruct-preview-mxfp4-msa) | MXFP4 | `msa` |
-| [allam-7b-instruct-preview-nvfp4_awq_lite-gulf_](https://huggingface.co/HeshamSA/allam-7b-instruct-preview-nvfp4_awq_lite-gulf_) | NVFP4, AWQ (`awq_lite`) | `gulf_` |
-| [allam-7b-instruct-preview-nvfp4_awq_lite-mixed_](https://huggingface.co/HeshamSA/allam-7b-instruct-preview-nvfp4_awq_lite-mixed_) | NVFP4, AWQ (`awq_lite`) | `mixed_` |
-| [allam-7b-instruct-preview-nvfp4_awq_lite-msa_](https://huggingface.co/HeshamSA/allam-7b-instruct-preview-nvfp4_awq_lite-msa_) | NVFP4, AWQ (`awq_lite`) | `msa_` |
+| [allam-7b-instruct-preview-nvfp4_awq_lite-gulf](https://huggingface.co/HeshamSA/allam-7b-instruct-preview-nvfp4_awq_lite-gulf) | NVFP4, AWQ (`awq_lite`) | `gulf` |
+| [allam-7b-instruct-preview-nvfp4_awq_lite-mixed](https://huggingface.co/HeshamSA/allam-7b-instruct-preview-nvfp4_awq_lite-mixed) | NVFP4, AWQ (`awq_lite`) | `mixed` |
+| [allam-7b-instruct-preview-nvfp4_awq_lite-msa](https://huggingface.co/HeshamSA/allam-7b-instruct-preview-nvfp4_awq_lite-msa) | NVFP4, AWQ (`awq_lite`) | `msa` |
 
 ### Aya 23 8B
 
@@ -43,9 +45,9 @@ files; the ids are listed as published.
 | [aya-23-8b-mxfp4-gulf](https://huggingface.co/HeshamSA/aya-23-8b-mxfp4-gulf) | MXFP4 | `gulf` |
 | [aya-23-8b-mxfp4-mixed](https://huggingface.co/HeshamSA/aya-23-8b-mxfp4-mixed) | MXFP4 | `mixed` |
 | [aya-23-8b-mxfp4-msa](https://huggingface.co/HeshamSA/aya-23-8b-mxfp4-msa) | MXFP4 | `msa` |
-| [aya-23-8b-nvfp4_awq_lite-gulf_](https://huggingface.co/HeshamSA/aya-23-8b-nvfp4_awq_lite-gulf_) | NVFP4, AWQ (`awq_lite`) | `gulf_` |
-| [aya-23-8b-nvfp4_awq_lite-mixed_](https://huggingface.co/HeshamSA/aya-23-8b-nvfp4_awq_lite-mixed_) | NVFP4, AWQ (`awq_lite`) | `mixed_` |
-| [aya-23-8b-nvfp4_awq_lite-msa_](https://huggingface.co/HeshamSA/aya-23-8b-nvfp4_awq_lite-msa_) | NVFP4, AWQ (`awq_lite`) | `msa_` |
+| [aya-23-8b-nvfp4_awq_lite-gulf](https://huggingface.co/HeshamSA/aya-23-8b-nvfp4_awq_lite-gulf) | NVFP4, AWQ (`awq_lite`) | `gulf` |
+| [aya-23-8b-nvfp4_awq_lite-mixed](https://huggingface.co/HeshamSA/aya-23-8b-nvfp4_awq_lite-mixed) | NVFP4, AWQ (`awq_lite`) | `mixed` |
+| [aya-23-8b-nvfp4_awq_lite-msa](https://huggingface.co/HeshamSA/aya-23-8b-nvfp4_awq_lite-msa) | NVFP4, AWQ (`awq_lite`) | `msa` |
 
 ### Fanar 1 9B Instruct
 
@@ -54,9 +56,9 @@ files; the ids are listed as published.
 | [fanar-1-9b-instruct-mxfp4-gulf](https://huggingface.co/HeshamSA/fanar-1-9b-instruct-mxfp4-gulf) | MXFP4 | `gulf` |
 | [fanar-1-9b-instruct-mxfp4-mixed](https://huggingface.co/HeshamSA/fanar-1-9b-instruct-mxfp4-mixed) | MXFP4 | `mixed` |
 | [fanar-1-9b-instruct-mxfp4-msa](https://huggingface.co/HeshamSA/fanar-1-9b-instruct-mxfp4-msa) | MXFP4 | `msa` |
-| [fanar-1-9b-instruct-nvfp4_awq_lite-gulf_](https://huggingface.co/HeshamSA/fanar-1-9b-instruct-nvfp4_awq_lite-gulf_) | NVFP4, AWQ (`awq_lite`) | `gulf_` |
-| [fanar-1-9b-instruct-nvfp4_awq_lite-mixed_](https://huggingface.co/HeshamSA/fanar-1-9b-instruct-nvfp4_awq_lite-mixed_) | NVFP4, AWQ (`awq_lite`) | `mixed_` |
-| [fanar-1-9b-instruct-nvfp4_awq_lite-msa_](https://huggingface.co/HeshamSA/fanar-1-9b-instruct-nvfp4_awq_lite-msa_) | NVFP4, AWQ (`awq_lite`) | `msa_` |
+| [fanar-1-9b-instruct-nvfp4_awq_lite-gulf](https://huggingface.co/HeshamSA/fanar-1-9b-instruct-nvfp4_awq_lite-gulf) | NVFP4, AWQ (`awq_lite`) | `gulf` |
+| [fanar-1-9b-instruct-nvfp4_awq_lite-mixed](https://huggingface.co/HeshamSA/fanar-1-9b-instruct-nvfp4_awq_lite-mixed) | NVFP4, AWQ (`awq_lite`) | `mixed` |
+| [fanar-1-9b-instruct-nvfp4_awq_lite-msa](https://huggingface.co/HeshamSA/fanar-1-9b-instruct-nvfp4_awq_lite-msa) | NVFP4, AWQ (`awq_lite`) | `msa` |
 
 ### Gemma 2 9B IT
 
@@ -68,10 +70,10 @@ files; the ids are listed as published.
 | [gemma-2-9b-it-nvfp4-mixed](https://huggingface.co/HeshamSA/gemma-2-9b-it-nvfp4-mixed) | NVFP4 | `mixed` |
 | [gemma-2-9b-it-nvfp4-msa](https://huggingface.co/HeshamSA/gemma-2-9b-it-nvfp4-msa) | NVFP4 | `msa` |
 | [gemma-2-9b-it-nvfp4_awq_clip-mixed](https://huggingface.co/HeshamSA/gemma-2-9b-it-nvfp4_awq_clip-mixed) | NVFP4, AWQ (`awq_clip`) | `mixed` |
-| [gemma-2-9b-it-nvfp4_awq_lite-gulf_](https://huggingface.co/HeshamSA/gemma-2-9b-it-nvfp4_awq_lite-gulf_) | NVFP4, AWQ (`awq_lite`) | `gulf_` |
+| [gemma-2-9b-it-nvfp4_awq_lite-gulf](https://huggingface.co/HeshamSA/gemma-2-9b-it-nvfp4_awq_lite-gulf) | NVFP4, AWQ (`awq_lite`) | `gulf` |
 | [gemma-2-9b-it-nvfp4_awq_lite-mixed](https://huggingface.co/HeshamSA/gemma-2-9b-it-nvfp4_awq_lite-mixed) | NVFP4, AWQ (`awq_lite`) | `mixed` |
 | [gemma-2-9b-it-nvfp4_awq_lite-mixed_](https://huggingface.co/HeshamSA/gemma-2-9b-it-nvfp4_awq_lite-mixed_) | NVFP4, AWQ (`awq_lite`) | `mixed_` |
-| [gemma-2-9b-it-nvfp4_awq_lite-msa_](https://huggingface.co/HeshamSA/gemma-2-9b-it-nvfp4_awq_lite-msa_) | NVFP4, AWQ (`awq_lite`) | `msa_` |
+| [gemma-2-9b-it-nvfp4_awq_lite-msa](https://huggingface.co/HeshamSA/gemma-2-9b-it-nvfp4_awq_lite-msa) | NVFP4, AWQ (`awq_lite`) | `msa` |
 
 ### Jais 2 8B Chat
 
@@ -80,9 +82,9 @@ files; the ids are listed as published.
 | [jais-2-8b-chat-mxfp4-gulf](https://huggingface.co/HeshamSA/jais-2-8b-chat-mxfp4-gulf) | MXFP4 | `gulf` |
 | [jais-2-8b-chat-mxfp4-mixed](https://huggingface.co/HeshamSA/jais-2-8b-chat-mxfp4-mixed) | MXFP4 | `mixed` |
 | [jais-2-8b-chat-mxfp4-msa](https://huggingface.co/HeshamSA/jais-2-8b-chat-mxfp4-msa) | MXFP4 | `msa` |
-| [jais-2-8b-chat-nvfp4_awq_lite-gulf_](https://huggingface.co/HeshamSA/jais-2-8b-chat-nvfp4_awq_lite-gulf_) | NVFP4, AWQ (`awq_lite`) | `gulf_` |
-| [jais-2-8b-chat-nvfp4_awq_lite-mixed_](https://huggingface.co/HeshamSA/jais-2-8b-chat-nvfp4_awq_lite-mixed_) | NVFP4, AWQ (`awq_lite`) | `mixed_` |
-| [jais-2-8b-chat-nvfp4_awq_lite-msa_](https://huggingface.co/HeshamSA/jais-2-8b-chat-nvfp4_awq_lite-msa_) | NVFP4, AWQ (`awq_lite`) | `msa_` |
+| [jais-2-8b-chat-nvfp4_awq_lite-gulf](https://huggingface.co/HeshamSA/jais-2-8b-chat-nvfp4_awq_lite-gulf) | NVFP4, AWQ (`awq_lite`) | `gulf` |
+| [jais-2-8b-chat-nvfp4_awq_lite-mixed](https://huggingface.co/HeshamSA/jais-2-8b-chat-nvfp4_awq_lite-mixed) | NVFP4, AWQ (`awq_lite`) | `mixed` |
+| [jais-2-8b-chat-nvfp4_awq_lite-msa](https://huggingface.co/HeshamSA/jais-2-8b-chat-nvfp4_awq_lite-msa) | NVFP4, AWQ (`awq_lite`) | `msa` |
 
 ### Llama 3.1 8B Instruct
 
@@ -91,9 +93,9 @@ files; the ids are listed as published.
 | [llama-3.1-8b-instruct-mxfp4-gulf](https://huggingface.co/HeshamSA/llama-3.1-8b-instruct-mxfp4-gulf) | MXFP4 | `gulf` |
 | [llama-3.1-8b-instruct-mxfp4-mixed](https://huggingface.co/HeshamSA/llama-3.1-8b-instruct-mxfp4-mixed) | MXFP4 | `mixed` |
 | [llama-3.1-8b-instruct-mxfp4-msa](https://huggingface.co/HeshamSA/llama-3.1-8b-instruct-mxfp4-msa) | MXFP4 | `msa` |
-| [llama-3.1-8b-instruct-nvfp4_awq_lite-gulf_](https://huggingface.co/HeshamSA/llama-3.1-8b-instruct-nvfp4_awq_lite-gulf_) | NVFP4, AWQ (`awq_lite`) | `gulf_` |
-| [llama-3.1-8b-instruct-nvfp4_awq_lite-mixed_](https://huggingface.co/HeshamSA/llama-3.1-8b-instruct-nvfp4_awq_lite-mixed_) | NVFP4, AWQ (`awq_lite`) | `mixed_` |
-| [llama-3.1-8b-instruct-nvfp4_awq_lite-msa_](https://huggingface.co/HeshamSA/llama-3.1-8b-instruct-nvfp4_awq_lite-msa_) | NVFP4, AWQ (`awq_lite`) | `msa_` |
+| [llama-3.1-8b-instruct-nvfp4_awq_lite-gulf](https://huggingface.co/HeshamSA/llama-3.1-8b-instruct-nvfp4_awq_lite-gulf) | NVFP4, AWQ (`awq_lite`) | `gulf` |
+| [llama-3.1-8b-instruct-nvfp4_awq_lite-mixed](https://huggingface.co/HeshamSA/llama-3.1-8b-instruct-nvfp4_awq_lite-mixed) | NVFP4, AWQ (`awq_lite`) | `mixed` |
+| [llama-3.1-8b-instruct-nvfp4_awq_lite-msa](https://huggingface.co/HeshamSA/llama-3.1-8b-instruct-nvfp4_awq_lite-msa) | NVFP4, AWQ (`awq_lite`) | `msa` |
 
 ### Qwen2.5 7B Instruct
 
@@ -104,9 +106,9 @@ files; the ids are listed as published.
 | [qwen2.5-7b-instruct-mxfp4-mixed](https://huggingface.co/HeshamSA/qwen2.5-7b-instruct-mxfp4-mixed) | MXFP4 | `mixed` |
 | [qwen2.5-7b-instruct-mxfp4-msa](https://huggingface.co/HeshamSA/qwen2.5-7b-instruct-mxfp4-msa) | MXFP4 | `msa` |
 | [qwen2.5-7b-instruct-mxfp4-msa_](https://huggingface.co/HeshamSA/qwen2.5-7b-instruct-mxfp4-msa_) | MXFP4 | `msa_` |
-| [qwen2.5-7b-instruct-nvfp4_awq_lite-gulf_](https://huggingface.co/HeshamSA/qwen2.5-7b-instruct-nvfp4_awq_lite-gulf_) | NVFP4, AWQ (`awq_lite`) | `gulf_` |
-| [qwen2.5-7b-instruct-nvfp4_awq_lite-mixed_](https://huggingface.co/HeshamSA/qwen2.5-7b-instruct-nvfp4_awq_lite-mixed_) | NVFP4, AWQ (`awq_lite`) | `mixed_` |
-| [qwen2.5-7b-instruct-nvfp4_awq_lite-msa_](https://huggingface.co/HeshamSA/qwen2.5-7b-instruct-nvfp4_awq_lite-msa_) | NVFP4, AWQ (`awq_lite`) | `msa_` |
+| [qwen2.5-7b-instruct-nvfp4_awq_lite-gulf](https://huggingface.co/HeshamSA/qwen2.5-7b-instruct-nvfp4_awq_lite-gulf) | NVFP4, AWQ (`awq_lite`) | `gulf` |
+| [qwen2.5-7b-instruct-nvfp4_awq_lite-mixed](https://huggingface.co/HeshamSA/qwen2.5-7b-instruct-nvfp4_awq_lite-mixed) | NVFP4, AWQ (`awq_lite`) | `mixed` |
+| [qwen2.5-7b-instruct-nvfp4_awq_lite-msa](https://huggingface.co/HeshamSA/qwen2.5-7b-instruct-nvfp4_awq_lite-msa) | NVFP4, AWQ (`awq_lite`) | `msa` |
 
 ## Stack
 
